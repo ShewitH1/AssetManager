@@ -10,6 +10,9 @@ public class Asset {
         this.dateAcquired = dateAcquired;
         this.originalCost = originalCost;
     }
+    public Asset() {
+
+    }
 
     public String getDescription() {
         return description;

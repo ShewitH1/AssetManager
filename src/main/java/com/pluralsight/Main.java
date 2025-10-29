@@ -32,11 +32,23 @@ public class Main {
 
 
         System.out.println("House: ");
-        for(Asset house_1 : asset_object){
+        for(Asset asset : asset_object){
             System.out.println("---------------------------------");
-            System.out.println("Description: " + house_1.getDescription());
-            System.out.println("Date acquired: " + house_1.getDateAcquired());
-            System.out.println("Original Cost: " + house_1.getOriginalCost());
+            System.out.println("Description: " + asset.getDescription());
+            System.out.println("Date acquired: " + asset.getDateAcquired());
+            System.out.println("Original Cost: " + asset.getOriginalCost());
+
+            //is this asset *actually* a House object in memory
+            if(asset instanceof House){ //true
+                //if this is safe, cast it to a cast
+                House house = (House) asset; //this is coverting the 'Asset' reference (asset) into a House reference
+                System.out.println("Address: " + house.getAddress());
+            } else if (asset instanceof Vehicle) {
+                Vehicle vehicle = (Vehicle) asset;
+                System.out.println("Year: " + vehicle.getYear());
+                System.out.println("Make/Model: " + vehicle.getMakeModel());
+            }
+
 
         }
 
