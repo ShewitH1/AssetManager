@@ -5,6 +5,7 @@ public class Vehicle extends Asset{
     private int year;
     private int odometer;
 
+    //used in getValue() method
     private Asset a;
 
     public Vehicle(String description, String dateAcquired, double originalCost, String makeModel, int year, int odometer) {
